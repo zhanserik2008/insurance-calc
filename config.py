@@ -1,1 +1,1 @@
-BASE_RATE = 3
+BASE_RATE = 5
