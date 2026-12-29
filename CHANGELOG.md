@@ -1,0 +1,9 @@
+- Revert "fix: BASE_RATE"
+- fix: BASE_RATE
+- config: BASE_RATE=4
+- config: BASE_RATE=3
+- feat: premium
+- fix: holder тексеру
+- docs: README, .gitignore
+- feat: конфигурация
+- feat: Policy класы
