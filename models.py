@@ -1,3 +1,4 @@
+"""Policy модулі"""
 class Policy:
     def __init__(self, holder, age, coverage):
         if not holder or not str(holder).strip():
